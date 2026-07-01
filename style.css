@@ -1,0 +1,9 @@
+/* Stage MUST be positioned for the background colour to fill the
+   hero. The core only forces position: absolute on the stage when
+   the hero is in auto-height mode; in managed-height mode (the
+   default) each hero owns positioning, so omitting this rule leaves
+   the stage as a 0×0 inline element and bg colour disappears. */
+crazygl-hero[data-crazygl="jumpytextfx"] crazygl-stage { position: absolute; inset: 0; z-index: 0; }
+crazygl-hero[data-crazygl="jumpytextfx"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; }
+crazygl-hero[data-crazygl="jumpytextfx"] .crazygl-jtfx-h { display: inline-flex; flex-wrap: wrap; justify-content: center; line-height: 1.15; letter-spacing: -0.02em; max-width: 96%; }
+crazygl-hero[data-crazygl="jumpytextfx"] .crazygl-jtfx-c { display: inline-block; min-width: 0.2em; will-change: transform; opacity: 0; }
